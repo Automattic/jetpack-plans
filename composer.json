@@ -10,7 +10,7 @@
 	},
 	"require-dev": {
 		"yoast/phpunit-polyfills": "^4.0.0",
-		"automattic/jetpack-status": "^7.1.3",
+		"automattic/jetpack-status": "^7.1.4-alpha",
 		"automattic/phpunit-select-config": "^1.0.12"
 	},
 	"suggest": {
